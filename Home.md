@@ -2,12 +2,10 @@
 # JDD Trucking
 ### Trucking done right!
 
-##  What is JDD Trucking?
-
+## What is JDD Trucking?
 JDD Trucking is a trucking company that is family owned and operated. We specialize in hauling produce and just about anything that fits within a 53' reefer trailer. We are derived from a family of truck drivers, who've spent nearly their entire lives incorporating their lives around the transportation industry! 
 
-##Website breakdown
-
+## Website Breakdown
 The home page is to help give a basic idea of who we are, what we haul, what equipment we use, and how we pride ourselves on timely deliveries. 
 
 The Routes page is to help our customers and future employees (drivers) to know where our main points of connections are and how long it takes, including mileage for those routes. 
