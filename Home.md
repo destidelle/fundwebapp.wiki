@@ -16,4 +16,6 @@ The Employment page is to help those driver-seeking individuals to find our empl
 
 The Contact us page is to help our audience find means to contact us with our phone number, email addresses, and address to our home-base. 
 
+## More Information
+
 Want more information? Please visit our [#Readme](https://github.com/destidelle/fundwebapp/blob/master/README.md) page for more informaiton. 
